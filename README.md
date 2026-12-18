@@ -171,3 +171,6 @@ Notes:
 
 <!-- handsoff-issue-1022 -->
 - #1022: dashboard: analytics chart tooltips do not show absolute values — only percentages shown
+
+<!-- handsoff-issue-1023 -->
+- #1023: dashboard: settings page bank account section shows no connection status — merchants don't know if payout is configured
